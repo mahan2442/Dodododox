@@ -1,0 +1,8 @@
+# Example Caddy configuration for automatic HTTPS.
+# Install Caddy on the VPS host and run it as a service.
+orbbin.ir {
+    encode zstd gzip
+    @internal path /api/internal/*
+    respond @internal 404
+    reverse_proxy 127.0.0.1:3000
+}

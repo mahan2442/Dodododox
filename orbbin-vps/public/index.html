@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#ffffff"><title>ORB BIN | استریم زنده</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="topbar">
+  <button class="hamburger" id="menuBtn" aria-label="باز کردن منو">☰</button>
+  <a class="brand" href="/"><span class="brand-mark">O</span><span>ORB <b>BIN</b></span></a>
+  <nav id="nav" class="nav">
+    <a href="#live">پخش زنده</a><a href="#gaming">اورب گیم</a><a href="#music">اورب موزیک</a><a href="#support">پشتیبانی</a>
+  </nav>
+  <div class="header-actions"><span class="orb-pill">✦ ORB</span><button class="btn btn-light" id="loginOpen">ورود</button><button class="btn btn-dark" id="registerOpen">عضویت</button><button class="avatar hidden" id="accountOpen">حساب من</button></div>
+</header>
+<main class="container">
+  <section class="hero">
+    <div class="hero-copy"><span class="eyebrow">دنیای استریم، یک قدم نزدیک‌تر</span><h1>لحظه‌های زنده،<br><span>انرژی بی‌نهایت.</span></h1><p>استریم‌های موردعلاقه‌ات را کشف کن، کانال‌ها را دنبال کن و با ORB از سازنده‌ها حمایت کن.</p><div class="hero-actions"><a class="btn btn-dark" href="#live">تماشای استریم‌ها <span>←</span></a><button class="btn btn-light" id="creatorInfo">شروع استریم</button></div><div class="hero-stats"><div><b>ORB BIN</b><small>جامعه‌ای برای سازنده‌ها</small></div><div><b>🎮 🎵 ✨</b><small>بازی، موسیقی و سرگرمی</small></div></div></div>
+    <div class="hero-art"><div class="art-glow"></div><div class="screen-card"><div class="screen-top"><span class="live-dot"></span> LIVE <span class="viewers">نمایش نمونه</span></div><div class="screen-visual"><div class="orb-symbol">O</div><div class="visual-lines"></div><span class="visual-label">YOUR NEXT<br>FAVORITE STREAM</span></div><div class="screen-bottom"><div class="mini-avatar">OB</div><div><b>دنیای ORB</b><small>استریم‌های تازه منتظر تو هستند</small></div><span class="diamond">◆</span></div></div><div class="float-chip chip-one">💎 هدیه ORB</div><div class="float-chip chip-two">⭐ استریمرها</div></div>
+  </section>
+  <section class="section" id="gaming"><div class="section-heading"><div><span class="eyebrow">دسته‌بندی‌ها</span><h2>از کجا شروع کنیم؟</h2></div><a class="text-link" href="#live">همه استریم‌ها ←</a></div>
+    <div class="category-grid">
+      <a class="category category-game" href="#live" data-category="اورب گیم"><span class="cat-icon">🎮</span><div><b>اورب گیم</b><small>ماینکرفت، کالاف و بیشتر</small></div><span class="arrow">↙</span></a>
+      <a class="category category-music" id="music" href="#live" data-category="اورب موزیک"><span class="cat-icon">🎵</span><div><b>اورب موزیک</b><small>صداهای تازه و زنده</small></div><span class="arrow">↙</span></a>
+      <a class="category category-create" href="#live" data-category="سرگرمی"><span class="cat-icon">✨</span><div><b>سرگرمی و خلاقیت</b><small>لحظه‌های متفاوت</small></div><span class="arrow">↙</span></a>
+    </div>
+    <div class="subcategories"><span>محبوب در اورب گیم:</span><button data-category="ماینکرفت">⛏️ ماینکرفت</button><button data-category="کالاف دیوتی">🔫 کالاف دیوتی</button><button data-category="گیم تالک">🎙️ گیم تالک</button><button data-category="سایر بازی‌ها">🕹️ سایر بازی‌ها</button></div>
+  </section>
+  <section class="section" id="live"><div class="section-heading"><div><span class="eyebrow">همین حالا کشف کن</span><h2>کانال‌های تازه</h2></div><span class="muted">کانال‌های فعال و تازه را پیدا کن و به جمع سازنده‌ها بپیوند.</span></div><div id="streamGrid" class="stream-grid"><div class="empty-state">در حال بارگذاری کانال‌ها…</div></div></section>
+  <section class="orb-banner"><div><span class="eyebrow">حمایت از سازنده‌ها</span><h2>یک ORB، یک انرژی تازه ✦</h2><p>هدیه بده، از سازنده‌های محبوبت حمایت کن و تاریخچه تراکنش‌هایت را در حساب خودت ببین.</p></div><button class="btn btn-dark" id="orbInfo">آشنایی با ORB</button></section>
+  <section class="section support-strip" id="support"><div><span class="eyebrow">کنارت هستیم</span><h2>سؤالی داری؟</h2><p>از بخش پشتیبانی برای پیگیری مشکلات حساب و پرداخت استفاده کن.</p></div><button class="btn btn-light" id="supportOpen">ثبت درخواست پشتیبانی</button></section>
+</main>
+<footer><a class="brand" href="/"><span class="brand-mark">O</span><span>ORB <b>BIN</b></span></a><span>© ORB BIN — نسخه اولیه</span><span>امنیت حساب و پرداخت را جدی بگیر.</span></footer>
+<div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-card"><button class="modal-close" id="modalClose" aria-label="بستن">×</button><h2 id="modalTitle">ورود</h2><div id="modalContent"></div><p id="modalMessage" class="form-message" aria-live="polite"></p></div></div>
+<script src="/app.js" defer></script>
+</body></html>
